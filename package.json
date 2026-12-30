@@ -1,0 +1,46 @@
+{
+  "name": "@vihangayt_npm/kitsu.js",
+  "version": "1.0.0",
+  "description": "Unofficial Kitsu client: anime search, trending, details, episode lists and official streaming links with languages. No API key, zero dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "kitsujs": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/test.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kitsu",
+    "anime",
+    "anime-search",
+    "anime-info",
+    "episodes",
+    "whatsapp-bot",
+    "vihangayt"
+  ],
+  "author": "VihangaYT <https://vihangayt.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/kitsu-js.git"
+  },
+  "homepage": "https://github.com/vihangafr/kitsu-js#readme",
+  "bugs": {
+    "url": "https://github.com/vihangafr/kitsu-js/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
